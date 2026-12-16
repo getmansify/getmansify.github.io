@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "news": [
+    {
+      "id": "1.0.8",
+      "minApp": "1.0.8",
+      "maxApp": "",
+      "lines": {
+        "en": [
+          "Fixed: a run could fail at the settings step while Flow Agent was on.",
+          "New: if a row fails, send us a report with one button. You see all of it before it is sent.",
+          "When Flow changes its page, our fixes now reach you faster."
+        ],
+        "ar": [
+          "أصلحنا مشكلة كانت تُفشل التشغيل عند خطوة الإعدادات إذا كان Flow Agent مفعّلًا.",
+          "جديد: إذا فشل سطر، أرسل إلينا تقريرًا بضغطة زر، وترى محتواه كاملًا قبل إرساله.",
+          "عندما يغيّر Flow صفحته، تصل إليك إصلاحاتنا أسرع من قبل."
+        ],
+        "es": [
+          "Corregido: una ejecución podía fallar en el paso de ajustes con Flow Agent activado.",
+          "Nuevo: si una fila falla, envíanos un informe con un botón. Lo ves completo antes de enviarlo.",
+          "Cuando Flow cambia su página, nuestras correcciones te llegan más rápido."
+        ],
+        "pt": [
+          "Corrigido: uma execução podia falhar na etapa de configurações com o Flow Agent ativado.",
+          "Novo: se uma linha falhar, envie um relatório com um botão. Você vê tudo antes de enviar.",
+          "Quando o Flow muda a página, nossas correções chegam mais rápido até você."
+        ],
+        "fr": [
+          "Corrigé : une exécution pouvait échouer à l’étape des réglages quand Flow Agent était activé.",
+          "Nouveau : si une ligne échoue, envoyez-nous un rapport avec un seul bouton. Vous le voyez en entier avant l’envoi.",
+          "Quand Flow change sa page, nos corrections vous parviennent plus vite."
+        ],
+        "hi": [
+          "ठीक किया गया: Flow Agent चालू होने पर रन सेटिंग वाले चरण पर विफल हो सकता था।",
+          "नया: कोई पंक्ति विफल हो, तो एक बटन से हमें रिपोर्ट भेजें। भेजने से पहले आप पूरी रिपोर्ट देख सकते हैं।",
+          "Flow अपना पेज बदले, तो हमारे सुधार अब आप तक जल्दी पहुँचते हैं।"
+        ],
+        "id": [
+          "Diperbaiki: proses bisa gagal di langkah pengaturan saat Flow Agent aktif.",
+          "Baru: jika satu baris gagal, kirim laporan kepada kami dengan satu tombol. Anda melihat seluruh isinya sebelum dikirim.",
+          "Saat Flow mengubah halamannya, perbaikan kami kini lebih cepat sampai kepada Anda."
+        ],
+        "tr": [
+          "Düzeltildi: Flow Agent açıkken çalıştırma ayarlar adımında başarısız olabiliyordu.",
+          "Yeni: bir satır başarısız olursa tek düğmeyle bize rapor gönderin. Göndermeden önce tamamını görürsünüz.",
+          "Flow sayfasını değiştirdiğinde düzeltmelerimiz artık size daha hızlı ulaşıyor."
+        ]
+      }
+    }
+  ],
+  "notice": null,
+  "help": {}
+}

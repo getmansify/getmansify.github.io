@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-17",
+  "updated": "2026-12-16",
   "minApp": "1.0.1",
   "labels": {
     "generate": [], "settings": [], "addRef": [], "model": [], "search": [], "tileMore": [],
@@ -12,5 +12,5 @@
     "addToPrompt": [], "uploadMedia": [], "originalSize": [], "download": [],
     "tooFast": [], "audio": [], "quota": [], "promptLost": []
   },
-  "selectors": { "promptBox": [], "agentChip": [], "tile": [], "menuItem": [], "backdrop": [] }
+  "selectors": { "promptBox": [], "agentChip": ["flow-agent-mode-switch button"], "tile": [], "menuItem": [], "backdrop": [] }
 }

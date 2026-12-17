@@ -54,7 +54,7 @@
     put('mansify-theme', root.dataset.theme); syncMode();
   });
 
-  /* ---------- word-by-word headlines and letter-by-letter wordmark ---------- */
+  /* ---------- word-by-word headlines ---------- */
   $$('[data-split]').forEach((el) => {
     let i = 0;
     const walk = (node) => {
@@ -76,10 +76,6 @@
     };
     walk(el);
     el.classList.add('split');
-  });
-  $$('.wordmark').forEach((el) => {
-    const word = el.textContent.trim(); el.textContent = '';
-    [...word].forEach((ch, i) => { const s = document.createElement('span'); s.className = 'l'; s.style.setProperty('--i', i); s.textContent = ch; el.appendChild(s); });
   });
 
   /* ---------- reveal on scroll ---------- */

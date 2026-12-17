@@ -135,6 +135,83 @@
    }
   },
   {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I run many prompts in Google Flow at once?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Put one prompt per row in an Excel, CSV or text file, open your Flow project, drop the file on the Prompt Batch side panel and press Start. It sends each prompt, waits for the result, names it and downloads it. Step by step: run many prompts in Google Flow."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it make Veo videos too?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A row can be a video from text, or a picture brought to life with a start image, with its own length and resolution. See make many Veo videos in Google Flow."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many prompts can one file hold?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 50 prompts per file. For a longer list, split it into several files and run them one after another, with a break in between."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your first 8 results are free, with every feature included. After that, Pro removes the limit, as a monthly plan or a one-time lifetime licence. See pricing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it use my Flow credits?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It works in your own Flow account and uses your own credits, exactly as if you typed each prompt yourself. The panel shows how many images, videos and credits a run will use before it starts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it collect my data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything stays in your browser. Prompt Batch has no server. If you buy Pro, it sends only your licence key (with a random id for your computer) to Freemius to check it. Read the privacy policy."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use one key on more than one computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, on up to 2 computers that belong to you. Please don't share your key; see the licence terms."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I lost my licence key.",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your key is in your purchase email and always at users.freemius.com (sign in with the email you bought with)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this made by Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Prompt Batch is an independent tool by Mansify. It is not made, endorsed or supported by Google. You are responsible for following Google's Terms of Service and Generative AI Prohibited Use Policy."
+     }
+    }
+   ]
+  },
+  {
    "@type": "Organization",
    "@id": "https://mansify.app/#org",
    "name": "Mansify",
@@ -158,8 +235,7 @@
 <div class="nav" id="nav">
   <div class="wrap bar">
     <a class="logo" href="../index.html" aria-label="Mansify home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M8.5 22V11l7.5 8 7.5-8v11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="7.5" r="2.2"/></svg>
-      Mansify
+      <svg viewBox="0 -163 829.84 243.69" aria-hidden="true"><path d="M0 0V-55.5A58.6 57.43 0 0 1 117.21 -55.5V0H79.24V-56.41A20.64 23.11 0 0 0 37.97 -56.41V0ZM79.24 0V-55.5A58.6 57.43 0 0 1 196.44 -55.5V0H158.48V-56.41A20.64 23.11 0 0 0 117.21 -56.41V0ZM260.31 1.4Q245.64 1.4 234.81 -6.17Q223.98 -13.73 218.08 -26.7Q212.18 -39.67 212.18 -55.73Q212.18 -71.8 218.08 -84.77Q223.98 -97.73 234.81 -105.33Q245.64 -112.93 260.31 -112.93Q273.11 -112.93 282.58 -106.03Q292.04 -99.13 295.98 -86.8V-111.53H329.78V0H313.04Q305.07 0 300.52 -4.55Q295.98 -9.09 295.98 -17.07V-24.67Q292.04 -12.33 282.58 -5.47Q273.11 1.4 260.31 1.4ZM271.27 -28.13Q277.98 -28.13 283.58 -31.39Q289.18 -34.65 292.58 -40.83Q295.98 -47 295.98 -55.71Q295.98 -64.48 292.58 -70.67Q289.18 -76.87 283.55 -80.2Q277.92 -83.53 271.21 -83.53Q264.58 -83.53 258.94 -80.2Q253.31 -76.87 249.98 -70.67Q246.64 -64.48 246.64 -55.71Q246.64 -47 249.98 -40.83Q253.31 -34.67 258.97 -31.4Q264.64 -28.13 271.27 -28.13ZM353.18 0V-58.71A55.33 54.23 0 0 1 463.84 -58.71V0H425.88V-60.07A17.37 19.45 0 0 0 391.14 -60.07V0ZM528.71 1.4Q516.44 1.4 506.38 -2.37Q496.31 -6.13 489.51 -13.07Q482.71 -20 479.71 -29L510.84 -36.07Q512.31 -30.27 517.01 -26.9Q521.71 -23.53 528.44 -23.53Q535.11 -23.53 538.68 -26.23Q542.24 -28.93 542.24 -32.8Q542.24 -37.4 537.84 -39.73Q533.44 -42.07 526.41 -43.6Q519.38 -45.13 511.58 -47Q503.78 -48.87 496.74 -52.33Q489.71 -55.8 485.31 -61.97Q480.91 -68.13 480.91 -78.27Q480.91 -87.73 486.24 -95.6Q491.58 -103.47 501.68 -108.2Q511.78 -112.93 526.24 -112.93Q538.51 -112.93 547.84 -109.2Q557.18 -105.47 563.24 -98.7Q569.31 -91.93 571.84 -82.8L542.18 -74.93Q540.84 -81.07 536.71 -84.47Q532.58 -87.87 525.44 -87.87Q519.18 -87.87 515.94 -85.43Q512.71 -83 512.71 -79Q512.71 -74.53 517.11 -72.1Q521.51 -69.67 528.51 -68.03Q535.51 -66.4 543.34 -64.33Q551.18 -62.27 558.18 -58.63Q565.18 -55 569.58 -48.63Q573.98 -42.27 573.98 -31.93Q573.98 -22.4 568.41 -14.8Q562.84 -7.2 552.68 -2.9Q542.51 1.4 528.71 1.4ZM592.44 0V-111.53H626.18V0ZM609.51 -123.47Q599.78 -123.47 593.58 -129.06Q587.38 -134.66 587.38 -143.06Q587.38 -151.6 593.58 -157.3Q599.78 -163 609.51 -163Q619.2 -163 625.35 -157.3Q631.51 -151.6 631.51 -143.06Q631.51 -134.66 625.35 -129.06Q619.2 -123.47 609.51 -123.47ZM654.71 0V-83.6H642.24V-111.53H654.71V-117.33Q654.71 -128.8 659.01 -136.6Q663.31 -144.4 670.61 -148.97Q677.91 -153.53 687.14 -155.3Q696.38 -157.07 706.38 -156.53V-128.07Q702.64 -128.2 698.51 -127.5Q694.38 -126.8 691.51 -124.07Q688.64 -121.33 688.64 -115.33V-111.53H707.18V-83.6H688.64V0ZM796.24 -3.73V-111.53H829.84V-3.73Q829.84 7.6 826.44 18.03Q823.04 28.47 815.98 36.67Q808.91 44.87 797.91 49.67Q786.91 54.47 771.51 54.47Q758.18 54.47 746.84 50.1Q735.51 45.73 727.38 37.3Q719.24 28.87 715.38 16.73L744.71 6.8Q747.98 14.8 754.28 20.07Q760.58 25.33 770.18 25.33Q782.91 25.33 789.58 17.43Q796.24 9.53 796.24 -3.73ZM800.38 -51.8Q800.18 -36.27 796.88 -26.27Q793.58 -16.27 788.24 -10.73Q782.91 -5.2 776.51 -3Q770.11 -0.8 763.58 -0.8Q750.64 -0.8 740.78 -6.7Q730.91 -12.6 725.44 -23.47Q719.98 -34.33 719.98 -49.2V-111.53H753.24V-53.73Q753.24 -42.13 759.11 -35.77Q764.98 -29.4 774.71 -29.4Q781.51 -29.4 786.34 -32.8Q791.18 -36.2 793.71 -42.13Q796.24 -48.07 796.24 -55.73Z"/><path class="smile" d="M24.73 43.67Q36.09 55.48 47.67 63.50Q59.79 71.91 72.20 76.21Q85.13 80.69 98.22 80.69Q111.31 80.69 124.24 76.21Q136.65 71.91 148.77 63.50Q160.35 55.48 171.71 43.67L146.53 19.45Q137.59 28.75 128.87 34.80Q120.69 40.47 112.80 43.20Q105.43 45.76 98.22 45.76Q91.01 45.76 83.64 43.20Q75.75 40.47 67.57 34.80Q58.85 28.75 49.91 19.45Z"/></svg>
     </a>
     <nav>
       <a href="../index.html#products" aria-current="page"><span class="en">Products</span><span class="ar">المنتجات</span></a>
@@ -237,8 +313,8 @@
         <div class="pay-logos eg-only"><span><span class="en">Pay by</span><span class="ar">ادفع عبر</span></span><span class="pl"><img src="../img/pay/instapay.png" alt="" onerror="this.remove()">InstaPay</span><span class="pl"><img src="../img/pay/vodafone-cash.png" alt="" onerror="this.remove()">Vodafone Cash</span></div>
       </div>
       <div class="plan pro rv" data-d="2">
-        <div class="plan-top"><h3><span class="en">Pro lifetime</span><span class="ar">الاحترافية مدى الحياة</span></h3> <div class="offer" data-p="offer"><span class="en">Launch offer · <span data-p="off">50</span>% off</span><span class="ar">عرض الإطلاق · خصم <span data-p="off">50</span>%</span></div></div>
-        <div class="price"><s data-p="was">$15</s> <span data-p="now">$7.50</span> <small><span class="en">one-time</span><span class="ar">مرة واحدة</span></small></div>
+        <div class="plan-top"><h3><span class="en">Pro lifetime</span><span class="ar">الاحترافية مدى الحياة</span></h3> <div class="offer" data-p="offer"><span class="en">Limited offer · <span data-p="off">25</span>% off</span><span class="ar">عرض محدود · خصم <span data-p="off">25</span>%</span></div></div>
+        <div class="price"><s data-p="was">$15</s> <span data-p="now">$11.25</span> <small><span class="en">one-time</span><span class="ar">مرة واحدة</span></small></div>
         <ul>
           <li><span class="en">No limits: run as many prompts as your Flow credits allow</span><span class="ar">بلا أي حد: شغّل أوامر بقدر رصيدك في Flow</span></li>
           <li><span class="en">Pay once, no subscription ever</span><span class="ar">ادفع مرة واحدة، بلا اشتراك أبدًا</span></li>
@@ -267,7 +343,9 @@
       <a class="step spot-card rv" href="guides/run-many-prompts-google-flow"><span class="gpic"><img class="en" src="../img/guides/pb-panel-1-en.jpg" width="1280" height="800" loading="lazy" alt="Prompt Batch running a list of prompts in Flow"><img class="ar" src="../img/guides/pb-panel-1-ar.jpg" width="1280" height="800" loading="lazy" alt="Prompt Batch تشغّل قائمة أوامر في Flow"></span><h3><span class="en">Run many prompts in Google Flow at once</span><span class="ar">شغّل أوامر كثيرة في Google Flow دفعة واحدة</span></h3><p><span class="en">From an Excel, CSV or text file to a folder of named images and videos.</span><span class="ar">من ملف Excel أو CSV أو نص، إلى مجلد فيه صور وفيديوهات مسمّاة.</span></p><span class="more"><span class="en">Read the guide</span><span class="ar">اقرأ الشرح</span><svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
       <a class="step spot-card rv" data-d="1" href="guides/download-google-flow-results"><span class="gpic"><img class="en" src="../img/guides/pb-panel-2-en.jpg" width="1280" height="800" loading="lazy" alt="A finished run with every file downloaded"><img class="ar" src="../img/guides/pb-panel-2-ar.jpg" width="1280" height="800" loading="lazy" alt="تشغيل مكتمل وكل الملفات محمّلة"></span><h3><span class="en">Download every Flow result with clean names</span><span class="ar">حمّل كل نتائج Flow بأسماء مرتّبة</span></h3><p><span class="en">Every image and video saved as 01_name.jpg, in the order of your file, at the size you choose.</span><span class="ar">كل صورة وفيديو تُحفظ باسم مثل 01_name.jpg، بترتيب ملفك، وبالحجم الذي تختاره.</span></p><span class="more"><span class="en">Read the guide</span><span class="ar">اقرأ الشرح</span><svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
       <a class="step spot-card rv" data-d="2" href="guides/google-flow-requesting-generations-too-quickly"><span class="gpic"><img class="en" src="../img/guides/pb-panel-3-en.jpg" width="1280" height="800" loading="lazy" alt="Prompt Batch tips for a calm pace"><img class="ar" src="../img/guides/pb-panel-3-ar.jpg" width="1280" height="800" loading="lazy" alt="نصائح Prompt Batch لإيقاع هادئ"></span><h3><span class="en">Flow says “requesting generations too quickly”</span><span class="ar">رسالة «<bdi dir="ltr">requesting generations too quickly</bdi>» في Flow</span></h3><p><span class="en">What the message means, what to do right now, and how to pace long lists so you see it less.</span><span class="ar">ماذا تعني الرسالة، وماذا تفعل الآن، وكيف تنظّم القوائم الطويلة لتقلّل ظهورها.</span></p><span class="more"><span class="en">Read the guide</span><span class="ar">اقرأ الشرح</span><svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <a class="step spot-card rv" href="guides/make-many-veo-videos-google-flow"><span class="gpic"><img class="en" src="../img/pb-video-en.jpg" width="1280" height="720" loading="lazy" alt="Prompt Batch making videos in Google Flow"><img class="ar" src="../img/pb-video-ar.jpg" width="1280" height="720" loading="lazy" alt="Prompt Batch تصنع فيديوهات في Google Flow"></span><h3><span class="en">Make many Veo videos in Google Flow</span><span class="ar">اصنع فيديوهات Veo كثيرة في Google Flow</span></h3><p><span class="en">Videos from text, pictures brought to life, or both, from one CSV or Excel file.</span><span class="ar">فيديوهات من نص، أو صور تتحرك، أو الاثنان معًا، من ملف CSV أو Excel واحد.</span></p><span class="more"><span class="en">Read the guide</span><span class="ar">اقرأ الشرح</span><svg class="arr" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
     </div>
+    <p class="guides-more rv"><span class="en">Flow messages explained: <a href="guides/google-flow-veo-audio-generation-failed">“Audio generation failed”</a> · <a href="guides/google-flow-requesting-generations-too-quickly">“requesting generations too quickly”</a></span><span class="ar">شرح رسائل Flow: <a href="guides/google-flow-veo-audio-generation-failed">«<bdi dir="ltr">Audio generation failed</bdi>»</a> · <a href="guides/google-flow-requesting-generations-too-quickly">«<bdi dir="ltr">requesting generations too quickly</bdi>»</a></span></p>
   </section>
 
   <section class="block wrap" id="how">
@@ -288,6 +366,8 @@
       <a class="pvid ar" href="https://youtu.be/sWJLdTrwzoQ" data-yt="sWJLdTrwzoQ" target="_blank" rel="noopener"><img src="../img/pb-video-ar.jpg" width="1280" height="720" loading="lazy" alt="شاهد شرح Prompt Batch (دقيقتان)"><span class="play" aria-hidden="true"></span></a>
       <p class="pvid-note"><span class="en">Watch it in 2 minutes. The video loads from YouTube when you press play.</span><span class="ar">شاهد الشرح في دقيقتين. يُحمَّل الفيديو من YouTube عند الضغط على التشغيل.</span></p>
     </div>
+    <!-- demand test link (2026-11-22, remove after ~2026-12-06) -->
+    <p class="guides-more rv"><span class="en">New idea: turn a whole video script into scene prompts for this list. <a href="../script-to-scenes/">Tell us if you want it</a></span><span class="ar">فكرة جديدة: حوّل نص فيديو كامل إلى أوامر مشاهد لهذه القائمة. <a href="../script-to-scenes/">أخبرنا إن كنت تريدها</a></span></p>
   </section>
 
   <section class="block wrap" id="features">
@@ -302,7 +382,7 @@
       <div class="fstat spot-card rv"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="big" dir="ltr">50</span></div><h3><span class="en">prompts in one file</span><span class="ar">أمرًا في ملف واحد</span></h3><p><span class="en">Images and videos together. Each row picks its own shape, model, 1–4 results, video resolution and length.</span><span class="ar">صور وفيديوهات معًا. ولكل صف شكله ونموذجه وعدد نتائجه (من 1 إلى 4)، ودقة الفيديو وطوله.</span></p></div>
       <div class="fstat spot-card rv" data-d="1"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="big mono" dir="ltr">xlsx · csv · txt</span></div><h3><span class="en">Bring the file you have</span><span class="ar">ملفك كما هو</span></h3><p><span class="en">Load a spreadsheet or a text file, or paste your prompts. Arabic column names work too.</span><span class="ar">حمّل جدولًا أو ملفًا نصيًا، أو الصق أوامرك مباشرة. وتعمل عناوين الأعمدة العربية أيضًا.</span></p></div>
       <div class="fstat spot-card rv" data-d="2"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></span><span class="big mono" dir="ltr">01_name.jpg</span></div><h3><span class="en">Named and saved for you</span><span class="ar">تُسمّى وتُحفظ لك</span></h3><p><span class="en">Every result is renamed in Flow and downloaded in order, so a later row can use it as a reference.</span><span class="ar">تُسمّى كل نتيجة في Flow وتُحمَّل بالترتيب، فيستطيع صف لاحق أن يستخدمها مرجعًا.</span></p></div>
-      <div class="fstat spot-card rv"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="big" dir="ltr">10s+</span></div><h3><span class="en">A calm, human pace</span><span class="ar">إيقاع هادئ يشبه الإنسان</span></h3><p><span class="en">At least 10 seconds between prompts, a little different each time. It stops on its own if Flow reports unusual activity.</span><span class="ar">10 ثوانٍ على الأقل بين الأوامر، وتتغيّر قليلًا في كل مرة. وتتوقف وحدها إذا أبلغ Flow عن نشاط غير معتاد.</span></p></div>
+      <div class="fstat spot-card rv"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="big" dir="ltr">10s+</span></div><h3><span class="en">A calm, human pace</span><span class="ar">إيقاع هادئ يشبه الإنسان</span></h3><p><span class="en">At least 5 seconds between prompts, a little different each time. It stops on its own if Flow reports unusual activity.</span><span class="ar">5 ثوانٍ على الأقل بين الأوامر، وتتغيّر قليلًا في كل مرة. وتتوقف وحدها إذا أبلغ Flow عن نشاط غير معتاد.</span></p></div>
       <div class="fstat spot-card rv" data-d="1"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="big" dir="ltr">7 ✓ · 1 ✕</span></div><h3><span class="en">One failure never stops the run</span><span class="ar">فشل صف لا يوقف القائمة</span></h3><p><span class="en">The next row simply starts. At the end you get a clear summary, and a second run skips what is already made.</span><span class="ar">يبدأ الصف التالي ببساطة. وفي النهاية يظهر ملخص واضح، والتشغيل الثاني يتخطّى ما صُنع من قبل.</span></p></div>
       <div class="fstat spot-card rv" data-d="2"><div class="ftop"><span class="fic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><span class="big" dir="ltr">8</span></div><h3><span class="en">languages, light or dark</span><span class="ar">لغات، فاتح أو داكن</span></h3><p><span class="en">English, Arabic and six more languages in the panel. It works with Flow in English or Arabic.</span><span class="ar">العربية والإنجليزية وست لغات أخرى في اللوحة. وتعمل مع Flow بالإنجليزية أو بالعربية.</span></p></div>
     </div>
@@ -316,6 +396,10 @@
       </div>
     </div>
     <div class="faq rv">
+      <details><summary><span class="en">How do I run many prompts in Google Flow at once?</span><span class="ar">كيف أشغّل أوامر كثيرة في Google Flow دفعة واحدة؟</span></summary><p><span class="en">Put one prompt per row in an Excel, CSV or text file, open your Flow project, drop the file on the Prompt Batch side panel and press Start. It sends each prompt, waits for the result, names it and downloads it. Step by step: <a href="guides/run-many-prompts-google-flow">run many prompts in Google Flow</a>.</span><span class="ar">ضع أمرًا واحدًا في كل صف من ملف Excel أو CSV أو نص، وافتح مشروعك في Flow، ثم أفلت الملف في اللوحة الجانبية لـ Prompt Batch واضغط «ابدأ». ترسل الإضافة كل أمر، وتنتظر النتيجة، ثم تسمّيها وتحمّلها. والشرح خطوة بخطوة في <a href="guides/run-many-prompts-google-flow">تشغيل أوامر كثيرة في Google Flow</a>.</span></p></details>
+      <details><summary><span class="en">Can it make Veo videos too?</span><span class="ar">هل تصنع فيديوهات Veo أيضًا؟</span></summary><p><span class="en">Yes. A row can be a video from text, or a picture brought to life with a start image, with its own length and resolution. See <a href="guides/make-many-veo-videos-google-flow">make many Veo videos in Google Flow</a>.</span><span class="ar">نعم. يمكن أن يكون الصف فيديو من نص، أو صورة تحرّكها بصورة بداية، مع مدة وجودة خاصة به. اقرأ <a href="guides/make-many-veo-videos-google-flow">اصنع فيديوهات Veo كثيرة في Google Flow</a>.</span></p></details>
+      <details><summary><span class="en">How many prompts can one file hold?</span><span class="ar">كم أمرًا يتسع له الملف الواحد؟</span></summary><p><span class="en">Up to 50 prompts per file. For a longer list, split it into several files and run them one after another, with a break in between.</span><span class="ar">حتى 50 أمرًا في الملف الواحد. وللقوائم الأطول، قسّمها على عدة ملفات وشغّلها واحدًا بعد الآخر، مع استراحة بينها.</span></p></details>
+      <details><summary><span class="en">Is it free?</span><span class="ar">هل هي مجانية؟</span></summary><p><span class="en">Your first 8 results are free, with every feature included. After that, Pro removes the limit, as a monthly plan or a one-time lifetime licence. See <a href="#pricing">pricing</a>.</span><span class="ar">أول 8 نتائج مجانية، مع كل المزايا. وبعدها تزيل النسخة الاحترافية الحد، باشتراك شهري أو بترخيص مدى الحياة تدفعه مرة واحدة. اطّلع على <a href="#pricing">الأسعار</a>.</span></p></details>
       <details><summary><span class="en">Does it use my Flow credits?</span><span class="ar">هل تستخدم رصيدي في Flow؟</span></summary><p><span class="en">Yes. It works in your own Flow account and uses your own credits, exactly as if you typed each prompt yourself. The panel shows how many images, videos and credits a run will use before it starts.</span><span class="ar">نعم. تعمل داخل حسابك على Flow وتستخدم رصيدك، تمامًا كما لو كتبت كل أمر بنفسك. وتعرض اللوحة عدد الصور والفيديوهات والرصيد الذي سيستهلكه التشغيل قبل أن يبدأ.</span></p></details>
       <details><summary><span class="en">Does it collect my data?</span><span class="ar">هل تجمع بياناتي؟</span></summary><p><span class="en">No. Everything stays in your browser. Prompt Batch has no server. If you buy Pro, it sends only your licence key (with a random id for your computer) to Freemius to check it. Read the <a href="privacy.html">privacy policy</a>.</span><span class="ar">لا. يبقى كل شيء في متصفحك، وليس لـ Prompt Batch أي خادم. وإذا اشتريت النسخة الاحترافية، فلا ترسل إلا مفتاح الترخيص (مع معرّف عشوائي لجهازك) إلى Freemius للتحقق منه. اقرأ <a href="privacy.html">سياسة الخصوصية</a>.</span></p></details>
       <details><summary><span class="en">Can I use one key on more than one computer?</span><span class="ar">هل يمكنني استخدام المفتاح على أكثر من جهاز؟</span></summary><p><span class="en">Yes, on up to 2 computers that belong to you. Please don't share your key; see the <a href="terms.html">licence terms</a>.</span><span class="ar">نعم، على جهازين كحد أقصى من أجهزتك. نرجو ألا تشارك مفتاحك مع غيرك، واطّلع على <a href="terms.html">شروط الترخيص</a>.</span></p></details>
@@ -672,7 +756,7 @@
   <footer class="site-foot">
     <div class="wrap fgrid">
       <div class="fbrand">
-        <a class="logo" href="../index.html" aria-label="Mansify home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9"/><path d="M8.5 22V11l7.5 8 7.5-8v11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24.5" cy="7.5" r="2.2"/></svg>Mansify</a>
+        <a class="logo" href="../index.html" aria-label="Mansify home"><svg viewBox="0 -163 829.84 243.69" aria-hidden="true"><path d="M0 0V-55.5A58.6 57.43 0 0 1 117.21 -55.5V0H79.24V-56.41A20.64 23.11 0 0 0 37.97 -56.41V0ZM79.24 0V-55.5A58.6 57.43 0 0 1 196.44 -55.5V0H158.48V-56.41A20.64 23.11 0 0 0 117.21 -56.41V0ZM260.31 1.4Q245.64 1.4 234.81 -6.17Q223.98 -13.73 218.08 -26.7Q212.18 -39.67 212.18 -55.73Q212.18 -71.8 218.08 -84.77Q223.98 -97.73 234.81 -105.33Q245.64 -112.93 260.31 -112.93Q273.11 -112.93 282.58 -106.03Q292.04 -99.13 295.98 -86.8V-111.53H329.78V0H313.04Q305.07 0 300.52 -4.55Q295.98 -9.09 295.98 -17.07V-24.67Q292.04 -12.33 282.58 -5.47Q273.11 1.4 260.31 1.4ZM271.27 -28.13Q277.98 -28.13 283.58 -31.39Q289.18 -34.65 292.58 -40.83Q295.98 -47 295.98 -55.71Q295.98 -64.48 292.58 -70.67Q289.18 -76.87 283.55 -80.2Q277.92 -83.53 271.21 -83.53Q264.58 -83.53 258.94 -80.2Q253.31 -76.87 249.98 -70.67Q246.64 -64.48 246.64 -55.71Q246.64 -47 249.98 -40.83Q253.31 -34.67 258.97 -31.4Q264.64 -28.13 271.27 -28.13ZM353.18 0V-58.71A55.33 54.23 0 0 1 463.84 -58.71V0H425.88V-60.07A17.37 19.45 0 0 0 391.14 -60.07V0ZM528.71 1.4Q516.44 1.4 506.38 -2.37Q496.31 -6.13 489.51 -13.07Q482.71 -20 479.71 -29L510.84 -36.07Q512.31 -30.27 517.01 -26.9Q521.71 -23.53 528.44 -23.53Q535.11 -23.53 538.68 -26.23Q542.24 -28.93 542.24 -32.8Q542.24 -37.4 537.84 -39.73Q533.44 -42.07 526.41 -43.6Q519.38 -45.13 511.58 -47Q503.78 -48.87 496.74 -52.33Q489.71 -55.8 485.31 -61.97Q480.91 -68.13 480.91 -78.27Q480.91 -87.73 486.24 -95.6Q491.58 -103.47 501.68 -108.2Q511.78 -112.93 526.24 -112.93Q538.51 -112.93 547.84 -109.2Q557.18 -105.47 563.24 -98.7Q569.31 -91.93 571.84 -82.8L542.18 -74.93Q540.84 -81.07 536.71 -84.47Q532.58 -87.87 525.44 -87.87Q519.18 -87.87 515.94 -85.43Q512.71 -83 512.71 -79Q512.71 -74.53 517.11 -72.1Q521.51 -69.67 528.51 -68.03Q535.51 -66.4 543.34 -64.33Q551.18 -62.27 558.18 -58.63Q565.18 -55 569.58 -48.63Q573.98 -42.27 573.98 -31.93Q573.98 -22.4 568.41 -14.8Q562.84 -7.2 552.68 -2.9Q542.51 1.4 528.71 1.4ZM592.44 0V-111.53H626.18V0ZM609.51 -123.47Q599.78 -123.47 593.58 -129.06Q587.38 -134.66 587.38 -143.06Q587.38 -151.6 593.58 -157.3Q599.78 -163 609.51 -163Q619.2 -163 625.35 -157.3Q631.51 -151.6 631.51 -143.06Q631.51 -134.66 625.35 -129.06Q619.2 -123.47 609.51 -123.47ZM654.71 0V-83.6H642.24V-111.53H654.71V-117.33Q654.71 -128.8 659.01 -136.6Q663.31 -144.4 670.61 -148.97Q677.91 -153.53 687.14 -155.3Q696.38 -157.07 706.38 -156.53V-128.07Q702.64 -128.2 698.51 -127.5Q694.38 -126.8 691.51 -124.07Q688.64 -121.33 688.64 -115.33V-111.53H707.18V-83.6H688.64V0ZM796.24 -3.73V-111.53H829.84V-3.73Q829.84 7.6 826.44 18.03Q823.04 28.47 815.98 36.67Q808.91 44.87 797.91 49.67Q786.91 54.47 771.51 54.47Q758.18 54.47 746.84 50.1Q735.51 45.73 727.38 37.3Q719.24 28.87 715.38 16.73L744.71 6.8Q747.98 14.8 754.28 20.07Q760.58 25.33 770.18 25.33Q782.91 25.33 789.58 17.43Q796.24 9.53 796.24 -3.73ZM800.38 -51.8Q800.18 -36.27 796.88 -26.27Q793.58 -16.27 788.24 -10.73Q782.91 -5.2 776.51 -3Q770.11 -0.8 763.58 -0.8Q750.64 -0.8 740.78 -6.7Q730.91 -12.6 725.44 -23.47Q719.98 -34.33 719.98 -49.2V-111.53H753.24V-53.73Q753.24 -42.13 759.11 -35.77Q764.98 -29.4 774.71 -29.4Q781.51 -29.4 786.34 -32.8Q791.18 -36.2 793.71 -42.13Q796.24 -48.07 796.24 -55.73Z"/><path class="smile" d="M24.73 43.67Q36.09 55.48 47.67 63.50Q59.79 71.91 72.20 76.21Q85.13 80.69 98.22 80.69Q111.31 80.69 124.24 76.21Q136.65 71.91 148.77 63.50Q160.35 55.48 171.71 43.67L146.53 19.45Q137.59 28.75 128.87 34.80Q120.69 40.47 112.80 43.20Q105.43 45.76 98.22 45.76Q91.01 45.76 83.64 43.20Q75.75 40.47 67.57 34.80Q58.85 28.75 49.91 19.45Z"/></svg></a>
         <p><span class="en">An independent software studio.</span><span class="ar">استوديو برمجيات مستقل.</span></p>
       </div>
       <div class="fcol"><h4>Mansify</h4><a href="../index.html#products"><span class="en">Products</span><span class="ar">المنتجات</span></a><a href="../index.html#approach"><span class="en">Approach</span><span class="ar">طريقتنا</span></a><a href="mailto:contact@mansify.app"><span class="en">Contact</span><span class="ar">تواصل</span></a></div>

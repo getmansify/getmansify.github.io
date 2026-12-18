@@ -1,6 +1,9 @@
 {
   "monthly": 4.5,
   "lifetime": 15,
+  "freeLimit": 8,
+  "freeDays": 14,
+  "freeAfter": 4,
   "off": 25,
   "coupon": "LAUNCH50",
   "launchEnds": "2027-01-14",

@@ -1,10 +1,11 @@
 {
   "monthly": 4.5,
   "lifetime": 15,
-  "off": 50,
+  "off": 25,
   "coupon": "LAUNCH50",
-  "launchEnds": "2026-12-16",
-  "launchUpdated": "2026-11-13",
+  "launchEnds": "2027-01-14",
+  "launchUpdated": "2026-12-17",
+  "egyptPrices": false,
   "egp": {
     "yearly": 250,
     "lifetime": 700,

@@ -10,7 +10,7 @@ Prompt Batch is a Chrome extension for Google Flow (Google's AI tool for images 
 - Up to 50 prompts per file; at least 5 seconds between prompts, a calm human pace. It stops on its own if Flow reports unusual activity or the credits run out.
 - Works in the user's own Flow account and uses their own Flow credits, exactly as if they typed each prompt.
 - Privacy: everything stays in the browser; no server, no data collected.
-- Price: the first 8 results are free with every feature. Pro removes the limit: monthly plan or one-time lifetime licence, on up to 2 computers. Current prices: https://mansify.app/prompt-batch/#pricing
+- Price: free results every day with every feature (8 a day for the first 14 days, then 4 a day). Pro removes the limit: monthly plan or one-time lifetime licence, on up to 2 computers. Current prices: https://mansify.app/prompt-batch/#pricing
 - Languages: English, Arabic, Spanish, Portuguese, French, Hindi, Indonesian, Turkish.
 - Independent tool, not made or endorsed by Google.
 - Install: https://chromewebstore.google.com/detail/prompt-batch/mgangjbcmdppnmlmaielildhagdlegob

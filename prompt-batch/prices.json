@@ -1,12 +1,12 @@
 {
-  "monthly": 4.5,
-  "lifetime": 15,
+  "monthly": 5,
+  "lifetime": 30,
   "freeLimit": 8,
   "freeDays": 14,
   "freeAfter": 4,
-  "off": 25,
+  "off": 50,
   "coupon": "LAUNCH50",
-  "launchEnds": "2027-01-14",
+  "launchEnds": "2026-12-30",
   "launchUpdated": "2026-12-17",
   "egyptPrices": false,
   "egp": {
@@ -18,5 +18,9 @@
     "vodafoneLink": "http://vf.eg/vfcash?id=mt&qrId=wbHnHf"
   },
   "facebook": "https://www.facebook.com/profile.php?id=61595487844847",
+  "annual": 15,
+  "yearCoupon": "PROMPT10",
+  "yearOff": 10,
+  "yearEnds": "2026-12-31",
   "region": "world"
 }
